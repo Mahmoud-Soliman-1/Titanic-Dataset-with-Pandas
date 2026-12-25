@@ -1,19 +1,25 @@
-# Titanic-Dataset-with-Pandas
-I'm delighted to present my recent work on the Titanic dataset, where I applied various data cleaning, transformation, and visualization techniques using Pandas. Here's an overview of what I've accomplished:
+# Titanic Passenger Survival Analysis
 
- <h3>🔍Outlier Removal: </h3> Identified and removed outliers for more accurate analysis.
- 
+A pandas notebook cleans passenger records and compares survival rates by sex, class, and age group.
 
- <h3>🧹 Data Cleaning: </h3> Removed columns that do not contribute to the model, such as names, to streamline the dataset.
- 
+## Question
+How did survival rates differ across passenger sex, ticket class, and age groups in the included dataset?
 
- <h3>📊 Age Classification: </h3> Created a new column from the age column to classify passengers into age groups (adult, child, etc.).For missing age values, I replaced them with zero to maintain consistency.
- 
+## Data
+`titanic.xls` has 1,309 rows and 14 columns. The source is not cited in the repository. The age field has 263 missing values; the notebook fills them with zero before analysis.
 
- <h3>👶 Survivor Analysis by Gender: </h3> Calculated the number of male and female survivors to understand the survival patterns based on gender.
- 
+## Method
+The notebook removes several identifying or fare-related columns, fills missing ages with zero, plots distributions, and calculates survival rates by sex, passenger class, and derived age group.
 
- <h3>👶 Survivor Analysis by Age Group: </h3> Analyzed survival rates across different age groups, determining how many infants, children, youths, and elderly passengers survived.
- 
+## Results
+The saved notebook reports survival rates of 72.75% for female passengers and 19.10% for male passengers. It reports 61.92% for first class, 42.96% for second class, and 25.53% for third class. Age-group results should be treated cautiously because missing ages were set to zero and then counted as babies.
 
- <h3>📈 Data Visualization: </h3> Visualized all the cleaned data to provide clear and insightful representations of the findings.
+## Tools
+Python, pandas, Matplotlib, Jupyter Notebook.
+
+## Files and run instructions
+- [Notebook](Pandas_Titanic_Project.ipynb)
+- [Original dataset](titanic.xls)
+- [Cleaned export](Titanic_Cleand.xls)
+
+Open the notebook in Jupyter and update its Windows-only input path to `titanic.xls`. The cleaned export is tab-separated text despite its `.xls` extension; re-export it with a matching file type before use.
